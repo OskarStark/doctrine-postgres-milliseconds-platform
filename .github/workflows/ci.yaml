@@ -107,4 +107,8 @@ jobs:
               run: "vendor/bin/phpunit --configuration=phpunit.xml.dist --coverage-clover=.build/logs/clover.xml"
 
             - name: "Send code coverage report to Codecov.io"
-              run: "bash <(curl -s https://codecov.io/bash)"
+              uses: "codecov/codecov-action@v5"
+              with:
+                  files: ".build/logs/clover.xml"
+                  token: "${{ secrets.CODECOV_TOKEN }}"
+                  fail_ci_if_error: false
