@@ -14,13 +14,12 @@ declare(strict_types=1);
 namespace OskarStark\Doctrine\Postgres\Platform\Tests\Unit\Doctrine\DBAL\Platforms;
 
 use OskarStark\Doctrine\Postgres\Platform\Doctrine\DBAL\Platforms\PostgreSQLMillisecondsPlatform;
+use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
 
 final class PostgreSQLMillisecondsPlatformTest extends TestCase
 {
-    /**
-     * @test
-     */
+    #[Test]
     public function getDateTimeFormatString(): void
     {
         $platform = new PostgreSQLMillisecondsPlatform();

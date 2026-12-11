@@ -1,8 +1,8 @@
 {
     "name": "oskarstark/doctrine-postgres-milliseconds-platform",
-    "type": "library",
     "description": "A Doctrine DBAL platform for Postgres with millisecond support",
     "license": "MIT",
+    "type": "library",
     "authors": [
         {
             "name": "Oskar Stark",
@@ -10,24 +10,17 @@
         }
     ],
     "require": {
-        "php": ">=8.1",
+        "php": ">=8.2",
         "doctrine/dbal": "^4.0"
     },
     "require-dev": {
         "ergebnis/composer-normalize": "^2.2",
-        "ergebnis/test-util": "^1.5",
-        "friendsofphp/php-cs-fixer": "^3.0",
+        "friendsofphp/php-cs-fixer": "^3.95",
         "phpstan/extension-installer": "^1.0",
-        "phpstan/phpstan": "^1.8",
-        "phpunit/phpunit": "^9.0"
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^11.5 || ^12.5"
     },
-    "config": {
-        "sort-packages": true,
-        "allow-plugins": {
-            "ergebnis/composer-normalize": true,
-            "phpstan/extension-installer": true
-        }
-    },
+    "minimum-stability": "stable",
     "autoload": {
         "psr-4": {
             "OskarStark\\Doctrine\\Postgres\\Platform\\": "src/"
@@ -38,7 +31,13 @@
             "OskarStark\\Doctrine\\Postgres\\Platform\\Tests\\": "tests/"
         }
     },
-    "minimum-stability": "stable",
+    "config": {
+        "allow-plugins": {
+            "ergebnis/composer-normalize": true,
+            "phpstan/extension-installer": true
+        },
+        "sort-packages": true
+    },
     "scripts": {
         "cs": [
             "vendor/bin/php-cs-fixer fix"
