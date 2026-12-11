@@ -1,8 +1,8 @@
 {
     "name": "oskarstark/doctrine-postgres-milliseconds-platform",
-    "type": "library",
     "description": "A Doctrine DBAL platform for Postgres with millisecond support",
     "license": "MIT",
+    "type": "library",
     "authors": [
         {
             "name": "Oskar Stark",
@@ -21,13 +21,7 @@
         "phpstan/phpstan": "^2.1",
         "phpunit/phpunit": "^11.5 || ^12.5"
     },
-    "config": {
-        "sort-packages": true,
-        "allow-plugins": {
-            "ergebnis/composer-normalize": true,
-            "phpstan/extension-installer": true
-        }
-    },
+    "minimum-stability": "stable",
     "autoload": {
         "psr-4": {
             "OskarStark\\Doctrine\\Postgres\\Platform\\": "src/"
@@ -38,7 +32,13 @@
             "OskarStark\\Doctrine\\Postgres\\Platform\\Tests\\": "tests/"
         }
     },
-    "minimum-stability": "stable",
+    "config": {
+        "allow-plugins": {
+            "ergebnis/composer-normalize": true,
+            "phpstan/extension-installer": true
+        },
+        "sort-packages": true
+    },
     "scripts": {
         "cs": [
             "vendor/bin/php-cs-fixer fix"
