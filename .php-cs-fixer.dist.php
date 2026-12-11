@@ -56,15 +56,13 @@ return (new PhpCsFixer\Config())
         'nullable_type_declaration_for_default_null_value' => false,
         'ordered_class_elements' => true,
         'ordered_imports' => true,
+        'php_unit_attributes' => true,
         'php_unit_construct' => true,
         'php_unit_dedicate_assert' => [
             'target' => 'newest',
         ],
         'php_unit_dedicate_assert_internal_type' => true,
         'php_unit_strict' => false,
-        'php_unit_test_annotation' => [
-            'style' => 'annotation',
-        ],
         'php_unit_test_case_static_method_calls' => [
             'call_type' => 'self',
         ],

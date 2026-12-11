@@ -6,4 +6,5 @@ composer.lock
 .php-cs-fixer.cache
 phpunit.xml
 .phpunit.result.cache
+.phpunit.cache
 .idea
