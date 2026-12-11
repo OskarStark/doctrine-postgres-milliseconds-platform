@@ -44,6 +44,13 @@ return (new PhpCsFixer\Config())
         ],
         'linebreak_after_opening_tag' => true,
         'logical_operators' => true,
+        'modifier_keywords' => [
+            'elements' => [
+                'const',
+                'method',
+                'property',
+            ],
+        ],
         'native_function_invocation' => [
             'include' => ['@compiler_optimized'],
             'scope' => 'namespaced'
@@ -71,13 +78,6 @@ return (new PhpCsFixer\Config())
         'single_line_throw' => false,
         'strict_comparison' => true,
         'strict_param' => true,
-        'visibility_required' => [
-            'elements' => [
-                'const',
-                'method',
-                'property',
-            ],
-        ],
         'void_return' => true,
     ])
     ->setFinder($finder)
